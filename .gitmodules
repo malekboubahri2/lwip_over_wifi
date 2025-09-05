@@ -1,3 +1,6 @@
 [submodule "lwip"]
 	path = lwip
 	url = https://github.com/lwip-tcpip/lwip.git
+[submodule "stm32-mx-wifi"]
+	path = stm32-mx-wifi
+	url = https://github.com/STMicroelectronics/stm32-mx-wifi.git
